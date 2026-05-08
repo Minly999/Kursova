@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="SortingLogic.Library.Models.SortMetrics">
+    <Position X="6.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAEAAAAAAAAAAAAAAIAAAAAAAAAAAAAAIAA=</HashCode>
+      <FileName>Models\SortMetrics.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SortingLogic.Library.Algorithms.HeapSorter" BaseTypeListCollapsed="true">
+    <Position X="6.25" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAgAAAAAAAAAAAIAQAAAAAAABAAAAAAAABAAAAIA=</HashCode>
+      <FileName>Algorithms\HeapSorter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="SortingLogic.Library.Algorithms.IntroSorter" BaseTypeListCollapsed="true">
+    <Position X="4.5" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAgAEABAAAAAAAIAQAAAAAAABQAAAAAAABAAAAIA=</HashCode>
+      <FileName>Algorithms\IntroSorter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="SortingLogic.Library.Algorithms.QuickSorter" BaseTypeListCollapsed="true">
+    <Position X="2.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAgAAAAAAAAAAAAAQAAAAAAABQACAAAAABAAAAIA=</HashCode>
+      <FileName>Algorithms\QuickSorter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="SortingLogic.Library.Algorithms.SmoothSorter" BaseTypeListCollapsed="true">
+    <Position X="8" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAgAAAEAAAAAAAAASAAABAAABAAAAAAAAJAAAAIA=</HashCode>
+      <FileName>Algorithms\SmoothSorter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="SortingLogic.Library.Services.ArrayGenerator">
+    <Position X="4.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAE=</HashCode>
+      <FileName>Services\ArrayGenerator.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="SortingLogic.Library.Interfaces.ISorter">
+    <Position X="4.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Interfaces\ISorter.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Enum Name="SortingLogic.Library.Enums.GenerationMode">
+    <Position X="2.75" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAgAAAAAAAAAAAAgAAAABAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Enums\GenerationMode.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="SortingLogic.Library.Enums.SortOrder">
+    <Position X="2.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Enums\SortOrder.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

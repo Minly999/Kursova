@@ -1,0 +1,20 @@
+## Visual Studio темп та кеш
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+## Результати тестів
+TestResults/
+
+## NuGet пакети
+packages/
+*.nuget.props
+*.nuget.targets
+
+## Логи та тимчасові файли
+*.log
+*.tmp
